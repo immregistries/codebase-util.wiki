@@ -2,9 +2,9 @@ URL: [https://www.cdc.gov/vaccines/programs/iis/code-sets.html](https://www.cdc.
 
 Use eclipse project>codebase>cdc-source to view and format new text files
 
-Download new codes from CDC website and save:
-1. cpt ("CPT mapped to CVX" save in xml format
-2. cvx (download in 'xml new' format
+Download new codes from CDC website and save in xmlnew format unless otherwise noted:
+1. cpt ("CPT mapped to CVX")
+2. cvx
 3. cvxvis 'CVX mapped to VIS'
 4. NDClinker 'NDC crosswalk tables>NDC table access' download 3 different tables in flat file format (DO NOT format flat files)
 5. tradename (product name)
