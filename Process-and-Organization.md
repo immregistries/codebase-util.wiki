@@ -7,3 +7,9 @@ The codebase is divided into folders that hold the XML files:
 
 ![Process and Organization](https://raw.githubusercontent.com/immregistries/codebase/master/images/Codebase%20Organization%20and%20Process.png)
 
+The process begins by downloading the most recent code values from the CDC. These are stored in the base\sets directory. The person who downloads this verifies that the data looks basically the same, except for updates CDC has made since the previous download.
+
+Then UpdateFromCDCSource is run to read the CDC base data and add new concepts and links to the sets of data. The person who does this can verify the changes made by looking at source control to see what updates have been made to the sets. The process is careful to make sure the codes are always stored in the same order and in a neat XML format so it is easy to compare and find differences. 
+
+Then the person merging in the codes can run CompileCodesets. This makes the final Compiled.xml that can then be distributed. 
+
