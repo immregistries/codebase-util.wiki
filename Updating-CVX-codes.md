@@ -1,5 +1,3 @@
-The Codebase project is based on the code sets maintained by the CDC. These codes are transferred into the codebase as an additive process. New information, especially new codes, are transferred in. Missing information, such as descriptions and other information may be added as well. But no information that is already in the code base is updated or changed. This means that if the CDC updates descriptions or other additional information this will not be reflected in this process. This allows this project to receive new information but to ensure that any changes follow a community process for acecptance. 
-
 The URL for the CDC code sets are here: [https://www.cdc.gov/vaccines/programs/iis/code-sets.html](https://www.cdc.gov/vaccines/programs/iis/code-sets.html)
 
 Two projects will need to be checked out and opened in Eclipse:
