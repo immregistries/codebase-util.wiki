@@ -55,8 +55,137 @@ Add new CVX or update values that are not yet set in the project:
 * label: Only if not already set
 * description: Only if not already set, will also add Notes to the description if any notes are defined
 * codeStatus: Always set to valid
-* conceptType: Status from CDC is mapped as follows:
-** Never Active => never active
-** Pending => pending
-** Non-US => foreign vaccine
-** [default] => vaccine
+* conceptType: Status from CDC is mapped as follows: Never Active => never active, Pending => pending, Non-US => foreign vaccine,  Inactive, Active or [any other value] => vaccine
+
+The use Inactive/Active status is used to help determine if the vaccine should be updated as to when it is assumed to be Active and Inactive. If Active then the notBefore date is set to the lastUpdate date. If Inactive the notAfter date is set to the lastUpdate date. 
+
+## updateCpt()
+
+New codes are added, and field are updated if not set. All codes are marked as Valid and linked to CVX codes. 
+
+## updateVis()
+
+Update VIS information. 
+
+## updateMvx()
+
+Update similar to the CVX. MVX are marked with valid before and after dates based on Active/Inactive status. 
+
+## updateTradename()
+
+Updates the vaccine product concept and links them to the MVX and CVX codes. 
+
+## crossLink()
+
+The last step is to make sure that all concepts that are linked one way are linked back the other direction. In the codebase project there are no one way link. Any link that exists one direction also exists semantically the other direction. So cross link makes sure this happens.
+
+Cross link also checks to make sure that all the links reference a valid concept in the other table. If it doesn't exist then the link is removed. 
+
+## Example Output
+
+Here is an example output: 
+
+`Reading link file
+  + found 295 outer id links
+  + found 276 inner id links
+Reading Unit of Sale file
+  + added:   0
+  + expired: 0
+  + total:   906
+Reading Unit of Use file
+  + added:   0
+  + expired: 0
+  + total:   852
+Vaccine Group
+  + Added:   0
+  + Total:   38
+CVX
+  + Added:   0
+  + Total:   194
+CPT
+  + Added:   0
+  + Updated: 113
+  + Total:   120
+VIS
+  + Added Doc:   0
+  + Total Doc:   65
+  + Added Vac:   0
+  + Total Vac:   72
+MVX
+  + Added:   0
+  + Total:   77
+Tradename
+  + Added:   0
+  + Total:   115
+Cross Linking the following:
+  + VACCINATION_VIS_DOC_TYPE
+  + VACCINATION_VIS_VACCINES
+  + VACCINATION_CPT_CODE
+  + VACCINATION_TRADE_NAME
+  + VACCINE_GROUP
+  + VACCINATION_CVX_CODE
+  + VACCINATION_MANUFACTURER_CODE
+  + VACCINATION_NDC_CODE_UNIT_OF_USE
+  + VACCINATION_NDC_CODE_UNIT_OF_SALE
+  + INJECTION_AMOUNT
+  + INJECTION_GUIDANCE
+  + INJECTION_GUIDANCE_SITE
+  + BODY_ROUTE
+  + BODY_SITE
+Linking out from: VACCINATION_VIS_DOC_TYPE
+  + Links examined: 221
+  + Links removed:  0
+  + Links made:     0
+Linking out from: VACCINATION_VIS_VACCINES
+  + Links examined: 227
+  + Links removed:  0
+  + Links made:     0
+Linking out from: VACCINATION_CPT_CODE
+  + Links examined: 125
+  + Links removed:  0
+  + Links made:     1
+Linking out from: VACCINATION_TRADE_NAME
+  + Links examined: 239
+  + Links removed:  0
+  + Links made:     19
+Linking out from: VACCINE_GROUP
+  + Links examined: 169
+  + Links removed:  0
+  + Links made:     0
+Linking out from: VACCINATION_CVX_CODE
+  + Links examined: 1021
+  + Links removed:  0
+  + Links made:     3
+Linking out from: VACCINATION_MANUFACTURER_CODE
+  + Links examined: 648
+  + Links removed:  0
+  + Links made:     0
+Linking out from: VACCINATION_NDC_CODE_UNIT_OF_USE
+  + Links examined: 1351
+  + Links removed:  0
+  + Links made:     28
+Linking out from: VACCINATION_NDC_CODE_UNIT_OF_SALE
+  + Links examined: 927
+  + Links removed:  0
+  + Links made:     30
+Linking out from: INJECTION_AMOUNT
+  + Links examined: 29
+  + Links removed:  0
+  + Links made:     0
+Linking out from: INJECTION_GUIDANCE
+  + Links examined: 71
+  + Links removed:  0
+  + Links made:     0
+Linking out from: INJECTION_GUIDANCE_SITE
+  + Links examined: 13
+  + Links removed:  0
+  + Links made:     0
+Linking out from: BODY_ROUTE
+  + Links examined: 31
+  + Links removed:  0
+  + Links made:     0
+Linking out from: BODY_SITE
+  + Links examined: 8
+  + Links removed:  0
+  + Links made:     0
+`
