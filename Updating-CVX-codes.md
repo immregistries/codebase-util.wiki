@@ -33,3 +33,30 @@ Step 7: Compare changes in SourceTree to verify.
 
 Step 8: Commit to the repository
 
+# Process Details of the UpdateFromCDCSource
+
+The UpdateFromCDCSource transfers coded values from the CDC sets into the project with the assumption that new codes, concepts, and links made by the CDC should be automatically pulled into the code base project. Here is a description of the different logic steps that are taken and their implications.
+
+## readLinkFile()
+
+Reads the NDC linker file from the CDC that defines how NDC sell codes are linked to NDC use codes. This process creates maps that allow for the next steps to read the NDCs and create links between them. 
+
+## readCodesetUnitOfSale() and readCodesetUnitOfUse()
+
+Read both files and add new codes to the the appropriate NDC set. Also, if a code is not mentioned in these files, mark it has expired by setting it as not to be used a year from today. 
+
+## updateVaccineGroup()
+
+Add new vaccine groups that the CDC has defined. 
+
+## updateCvx()
+
+Add new CVX or update values that are not yet set in the project: 
+* label: Only if not already set
+* description: Only if not already set, will also add Notes to the description if any notes are defined
+* codeStatus: Always set to valid
+* conceptType: Status from CDC is mapped as follows:
+** Never Active => never active
+** Pending => pending
+** Non-US => foreign vaccine
+** [default] => vaccine
