@@ -11,8 +11,8 @@ The codebase-util should be imported as a Java project. The codebase should be i
 
 Step 1: Check out consensus branch [https://github.com/immregistries/codebase/tree/consensus](https://github.com/immregistries/codebase/tree/consensus)
 
-Step 2: Download new codes from CDC website and choose "XML New" format unless otherwise noted:
-1. cpt ("CPT mapped to CVX")
+Step 2: Download new codes from CDC website and choose "XML New" format unless otherwise noted. Save to dev\codebase on your local machine:
+1. cpt ("CPT mapped to CVX" save in xml format)
 2. cvx
 3. cvxvis 'CVX mapped to VIS'
 4. NDClinker 'NDC crosswalk tables>NDC table access' download 3 different tables in flat file format (DO NOT format flat files)
