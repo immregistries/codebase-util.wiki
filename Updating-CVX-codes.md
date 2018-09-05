@@ -22,7 +22,7 @@ Choose "XML New" format unless otherwise noted. Right-click on browser window an
 7. vis (vis barcode lookup table - use XML version)
 8. visurl (vis url table - use XML version)
 
-**Step 3**: In Eclipse, verify that format of files are the same and that the changes CDC is making are what you would expect. Normally we only see a few changes each month from CDC, so if this process is run every month the files should be basically the same. If they are quite different then either one of the downloads was done incorrectly or CDC has made a big change in their export formats.
+**Step 3**: In Eclipse, format XML files (Ctrl + Shift + F) so they are the same as before and that the changes CDC is making are what you would expect. Normally we only see a few changes each month from CDC, so if this process is run every month the files should be basically the same. If they are quite different then either one of the downloads was done incorrectly or CDC has made a big change in their export formats.
 
 **Step 4**: Compare changes in SourceTree.  
 
