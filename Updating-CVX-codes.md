@@ -9,9 +9,9 @@ The codebase-util should be imported as a Java project. The codebase should be i
 
 # Update Process
 
-Step 1: Check out consensus branch [https://github.com/immregistries/codebase/tree/consensus](https://github.com/immregistries/codebase/tree/consensus)
+**Step 1**: Check out consensus branch [https://github.com/immregistries/codebase/tree/consensus](https://github.com/immregistries/codebase/tree/consensus)
 
-Step 2: Download new codes from CDC website and choose "XML New" format unless otherwise noted. Save to dev\codebase on your local machine:
+**Step 2**: Download new codes from CDC website and choose "XML New" format unless otherwise noted. Save to dev\codebase on your local machine:
 1. cpt ("CPT mapped to CVX" save in xml format)
 2. cvx
 3. cvxvis 'CVX mapped to VIS'
@@ -21,17 +21,17 @@ Step 2: Download new codes from CDC website and choose "XML New" format unless o
 7. vis (vis barcode lookup table - use XML version)
 8. visurl (vis url table - use XML version)
 
-Step 3: Compare changes in SourceTree. Verify that format of files are the same and that the changes CDC is making are what you would expect. Normally we only see a few changes each month from CDC, so if this process is run every month the files should be basically the same. If they are quite different then either one of the downloads was done incorrectly or CDC has made a big change in their export formats. 
+**Step 3**: Compare changes in SourceTree. Verify that format of files are the same and that the changes CDC is making are what you would expect. Normally we only see a few changes each month from CDC, so if this process is run every month the files should be basically the same. If they are quite different then either one of the downloads was done incorrectly or CDC has made a big change in their export formats. 
 
-Step 4: Run the UpdateFromCDCSource. This can be done by command line, but it's easiest to do from directly in Eclipse. Make sure you have the codebase-util project in the same folder as the codebase project and the codebase project is named codebase. The tool assumes that codebase is located at "../codebase". Right click on the file in the file view on the left side, and select Run As >> Java Application. 
+**Step 4**: Run the UpdateFromCDCSource. This can be done by command line, but it's easiest to do from directly in Eclipse. Make sure you have the codebase-util project in the same folder as the codebase project and the codebase project is named codebase. The tool assumes that codebase is located at "../codebase". Right click on the file in the file view on the left side, and select Run As >> Java Application. 
 
-Step 5: Compare changes in SourceTree. The changes you saw coming from CDC should show up in the sets XML files.
+**Step 5**: Compare changes in SourceTree. The changes you saw coming from CDC should show up in the sets XML files.
 
-Step 6: Run the CompileCodesets just as in Step 4. 
+**Step 6**: Run the CompileCodesets just as in Step 4. 
 
-Step 7: Compare changes in SourceTree to verify. 
+**Step 7**: Compare changes in SourceTree to verify. 
 
-Step 8: Commit to the repository
+**Step 8**: Commit to the repository
 
 # Process Details of the UpdateFromCDCSource
 
