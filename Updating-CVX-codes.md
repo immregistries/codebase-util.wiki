@@ -12,7 +12,7 @@ The codebase-util should be imported as a Java project. The codebase should be i
 **Step 2**: Download new codes from CDC website:
 The URL for the CDC code sets are here: [https://www.cdc.gov/vaccines/programs/iis/code-sets.html](https://www.cdc.gov/vaccines/programs/iis/code-sets.html) 
 
-Choose "XML New" format unless otherwise noted. Right-click on browser window and "Save As" - Save to dev\codebase\cdc-source on your local machine:
+Choose "XML New" format unless otherwise noted. Right-click on browser window and "Save as..." - Save to dev\codebase\cdc-source on your local machine:
 1. cpt ("CPT mapped to CVX" save in xml format)
 2. cvx
 3. cvxvis 'CVX mapped to VIS'
