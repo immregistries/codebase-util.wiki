@@ -31,7 +31,7 @@ The codebase-util should be imported as a Java project. The codebase should be i
 
 **Step 7**: Compare changes in SourceTree to verify. 
 
-**Step 8**: Commit to the consensus branch of the repository
+**Step 8**: Commit to the "consensus" branch of the repository
 
 # Process Details of the UpdateFromCDCSource
 
