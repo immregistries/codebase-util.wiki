@@ -22,17 +22,19 @@ Choose "XML New" format unless otherwise noted. Right-click on browser window an
 7. vis (vis barcode lookup table - use XML version)
 8. visurl (vis url table - use XML version)
 
-**Step 3**: Compare changes in SourceTree. Verify that format of files are the same and that the changes CDC is making are what you would expect. Normally we only see a few changes each month from CDC, so if this process is run every month the files should be basically the same. If they are quite different then either one of the downloads was done incorrectly or CDC has made a big change in their export formats. 
+**Step 3**: In Eclipse, verify that format of files are the same and that the changes CDC is making are what you would expect. Normally we only see a few changes each month from CDC, so if this process is run every month the files should be basically the same. If they are quite different then either one of the downloads was done incorrectly or CDC has made a big change in their export formats.
 
-**Step 4**: Run the UpdateFromCDCSource. This can be done by command line, but it's easiest to do from directly in Eclipse. Make sure you have the codebase-util project in the same folder as the codebase project and the codebase project is named codebase. The tool assumes that codebase is located at "../codebase". Right click on the file in the file view on the left side, and select Run As >> Java Application. 
+**Step 4**: Compare changes in SourceTree.  
 
-**Step 5**: Compare changes in SourceTree. The changes you saw coming from CDC should show up in the sets XML files.
+**Step 5**: Run the UpdateFromCDCSource. This can be done by command line, but it's easiest to do from directly in Eclipse. Make sure you have the codebase-util project in the same folder as the codebase project and the codebase project is named codebase. The tool assumes that codebase is located at "../codebase". Right click on the file in the file view on the left side, and select Run As >> Java Application. 
 
-**Step 6**: Run the CompileCodesets just as in Step 4. 
+**Step 6**: Compare changes in SourceTree. The changes you saw coming from CDC should show up in the sets XML files.
 
-**Step 7**: Compare changes in SourceTree to verify. 
+**Step 7**: Run the CompileCodesets just as in Step 4. 
 
-**Step 8**: Commit to the "consensus" branch of the repository
+**Step 8**: Compare changes in SourceTree to verify. 
+
+**Step 9**: Commit to the "consensus" branch of the repository
 
 # Process Details of the UpdateFromCDCSource
 
