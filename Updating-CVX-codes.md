@@ -26,7 +26,9 @@ Choose "XML New" format unless otherwise noted. Right-click on browser window an
 
 **Step 4**: Compare changes in SourceTree.  
 
-**Step 5**: Run the UpdateFromCDCSource. This can be done by command line, but it's easiest to do from directly in Eclipse. Make sure you have the codebase-util project in the same folder as the codebase project and the codebase project is named codebase. The tool assumes that codebase is located at "../codebase". Right click on the file in the file view on the left side, and select Run As >> Java Application. 
+**Step 5**: Run the UpdateFromCDCSource (codebase-util>src/main/java>org.open.openimm...>Update FromCDCSource.java). 
+
+This can be done by command line, but it's easiest to do from directly in Eclipse. Make sure you have the codebase-util project in the same folder as the codebase project and the codebase project is named codebase. The tool assumes that codebase is located at "../codebase". Right click on the file in the file view on the left side, and select Run As >> Java Application. 
 
 **Step 6**: Compare changes in SourceTree. The changes you saw coming from CDC should show up in the sets XML files.
 
