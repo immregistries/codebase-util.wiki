@@ -7,7 +7,7 @@ The codebase-util should be imported as a Java project. The codebase should be i
 
 # Update Process
 
-**Step 1**: Check out consensus branch [https://github.com/immregistries/codebase/tree/consensus](https://github.com/immregistries/codebase/tree/consensus)
+**Step 1**: Check out master branch [https://github.com/immregistries/codebase-util.git](https://github.com/immregistries/codebase-util.git)
 
 **Step 2**: Download new codes from CDC website:
 The URL for the CDC code sets are here: [https://www.cdc.gov/vaccines/programs/iis/code-sets.html](https://www.cdc.gov/vaccines/programs/iis/code-sets.html) 
@@ -36,7 +36,7 @@ This can be done by command line, but it's easiest to do from directly in Eclips
 
 **Step 8**: Compare changes in SourceTree to verify. 
 
-**Step 9**: Commit to the "consensus" branch of the repository
+**Step 9**: Commit to the "master" branch of the repository
 
 # Process Details of the UpdateFromCDCSource
 
